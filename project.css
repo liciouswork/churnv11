@@ -1,0 +1,70 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: url('gradient.jpg') no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    height: auto;
+    min-height: 100vh;
+    font-family: 'Poppins', sans-serif;
+    overflow-y: auto;
+    position: relative;
+  }
+  
+  .form-container {
+    background: rgba(0, 0, 0, 0.8);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    color: white;
+    width: 350px;
+    box-shadow: 0 4px 10px rgba(255, 255, 255, 0.3);
+    margin: 50px 0;
+  }
+  
+  h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    letter-spacing: 1px;
+  }
+  
+  select, input, button {
+    width: 100%;
+    padding: 12px;
+    margin: 12px 0;
+    border-radius: 6px;
+    border: none;
+    font-size: 16px;
+    font-family: 'Poppins', sans-serif;
+  }
+  
+  select, input {
+    background: rgba(255, 255, 255, 0.9);
+    color: #333;
+  }
+  
+  button {
+    background: linear-gradient(135deg, #ff9800, #ff5722);
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+  
+  button:hover {
+    background: linear-gradient(135deg, #e68900, #e64a19);
+    transform: scale(1.05);
+  }
+  
+  /* G266 Text Styling */
+  .g266-text {
+    position: fixed;
+    top: 10px;
+    right: 10px;
+    font-size: 20px;
+    font-weight: bold;
+    font-style: italic;
+   color: white;
+  }
